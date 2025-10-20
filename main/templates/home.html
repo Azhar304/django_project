@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<div class="text-center">
+  <h1 class="mb-4">Welcome to Your Landing Page!</h1>
+  {% if user.is_authenticated %}
+    <p class="lead">Hello, {{ user.username }} 👋</p>
+  {% else %}
+    <p class="lead">Please <a href="/login/">login</a> or <a href="/register/">register</a> to continue.</p>
+  {% endif %}
+</div>
+{% endblock %}

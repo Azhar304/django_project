@@ -112,4 +112,24 @@ media/
 # Only for Development only
 # **/migrations/**
 # !**/migrations
-# !**/migrations/__init__.py
+# !**/migrations/__init__.py# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Django
+db.sqlite3
+/media
+/staticfiles
+
+# Environment
+.env
+venv/
+env/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
